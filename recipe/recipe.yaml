@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: azure-mgmt-maps
-  version: 2.1.0
+  version: "3.0.0"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/azure-mgmt-maps-${{ version }}.tar.gz
-  sha256: 5d56a697852e5416a76181f18c1d584ff3ef131ce000f6c3e202371db734748d
+  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
+  sha256: 386dc39ae1b99bba87db75ec255837636121a0b9cd4ef6f91b8e540e4c62eaa7
 
 build:
   number: 0
